@@ -1,0 +1,243 @@
+@media (max-width: 1500px){
+  .section3 .ci-about{
+    margin-left: 20%;
+  }
+  .section3 .wire .ci-about{
+    margin-left: 25%;
+  }
+}
+@media (max-width: 1200px){
+  .action-body{
+    flex-wrap: wrap;
+  }
+  .section3 .ci-about{
+    margin-left: 12%;
+  }
+  .section3 .wire{
+    padding-top: 15px;
+  }
+}
+@media (max-width: 991px){
+  .section2 .select-ssb__item.bg-blue,
+  .section2 .select-ssb__item.bg-beige {
+    align-items: center;
+    justify-content: center;
+  }
+  .section2 .select-ssb__item.bg-blue .sel-block,
+  .section2 .select-ssb__item.bg-beige .sel-block{
+    margin: 0;
+  }
+  .section5 .ci-about{
+    margin-left: 100%;
+    transform: translateX(-520px);
+  }
+  .section5 .bluetooh, .section5 .wire{
+    height: 300px;
+  }
+  .action-head .total-price{
+    flex-direction: column-reverse;
+    align-items: flex-end;
+  }
+
+  .modal .catalog-item{
+    width: calc((100% / 2) - 20px);
+  }
+}
+@media (max-width: 767px){
+  .action-head{
+    flex-direction: column;
+    .section-title{
+      margin-bottom: 25px;
+    }
+    .total-price{
+      margin-right: 0;
+      margin-bottom: 25px;
+      .price-new,
+      .price-old{
+        margin-right: 0;
+      }
+    }
+  }
+
+  .checkbox .label-text{
+    display: none;
+  }
+  .prod-card{
+    width: 100%;
+    height: auto;
+    margin: 0 0 15px 0;
+    flex-direction: row;
+    align-items: center;
+  }
+  .prod-card:before{
+    right: 50%;
+    top: calc(100% + 9px);
+  }
+  .prod-card--img{
+    width: 120px;
+    text-align: center;
+    margin-right: 15px;
+    padding-bottom: 20px;
+  }
+  .prod-card--img,
+  .prod-card--img img{
+    height: 60px;
+  }
+  .prod-card--label{
+    position: absolute;
+    right: 0;
+    top: 0;
+    .label-discount{
+      position: static;
+    }
+  }
+  .prod-card--change{
+    position: absolute;
+    top: 55px;
+    left: 90px;
+  }
+  .prod-card--title{
+    margin-right: 15px;
+  }
+  .prod-card--price{
+    padding-top: 0;
+    margin-right: 15px;
+    text-align: right;
+    height: 100%;
+    justify-content: flex-end;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .prod-card .checkbox{
+    height: 100%;
+    label{
+      margin-bottom: 0;
+    }
+    .cr{
+      margin-right: 15px;
+      height: 60px;
+      width: 60px;
+      .cr-icon{
+        font-size: 50px;
+        top: 30px;
+        left: 5px;
+      }
+    }
+  }
+  .action-body{
+    width: 100%;
+    margin: 0;
+  }
+
+  .prod-card.no-change{
+
+    .prod-card--img{
+      padding-bottom: 0;
+    }
+  }
+  .prod-card--title a{
+    display: inherit;
+    line-height: 1.2;
+  }
+  .section1{
+    min-height: 300px;
+  }
+
+  .section2 .section-title{
+    width: auto;
+    font-size: 21px;
+    margin: 0;
+    transform: none ;
+    padding: 15px;
+  }
+  .section2 .select-ssb__item{
+    padding: 15px 0;
+  }
+  .section3 .bluetooh,
+  .section3 .wire{
+    position: relative;
+    &:before{
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(228, 238, 240, 0.7);
+    }
+  }
+
+  .section3 .bluetooh, .section3 .wire{
+    height: 300px;
+  }
+  .section3 .ci-about,
+  .section3 .wire .ci-about{
+    position: relative;
+    margin: 5%;
+    width: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .section3 .ci-about{
+    .ci-img{
+      width: 200px;
+      margin-bottom: 25px;
+    }
+    .ci-title{
+      font-size: 21px;
+    }
+  }
+  .section5 .ci-title{
+    font-size: 21px;
+  }
+  .section5 .ci-about{
+    margin: 0;
+    transform: none;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(245, 245, 245, 0.7);
+    padding: 25px;
+  }
+}
+@media (max-width: 700px) {
+  .section2 .select-ssb__list{
+    flex-wrap: wrap;
+  }
+  .section2 .select-ssb__item.bg-blue .sel-block, .section2 .select-ssb__item.bg-beige .sel-block{
+    background-image: none;
+  }
+  .section2 .select-ssb__item{
+    width: 100%;
+    .sel-block{
+      width: auto;
+      height: auto;
+      flex-direction: row-reverse;
+      padding: 15px;
+      &:before{
+        display: none;
+      }
+      .check-icon{
+        margin-top: 0;
+        margin-right: 15px;
+      }
+    }
+  }
+}
+@media (max-width: 600px) {
+  .section1 .img-about .img-title{
+    font-size: 50px;
+  }
+}
+@media (max-width: 450px) {
+  .modal .catalog-item {
+    width: 100%;
+    margin: 0 0 15px 0;
+  }
+}
